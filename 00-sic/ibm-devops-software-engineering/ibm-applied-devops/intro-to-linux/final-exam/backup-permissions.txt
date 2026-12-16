@@ -1,0 +1,2 @@
+theia@theia-dvianaon:/home/project$ ls -l
+-rwxr-xr-x 1 theia users 1418 Oct 20 11:46 backup.sh

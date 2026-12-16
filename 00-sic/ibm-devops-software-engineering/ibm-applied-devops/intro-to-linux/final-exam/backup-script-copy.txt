@@ -1,0 +1,3 @@
+theia@theia-dvianaon:/home/project$ sudo cp backup.sh /usr/local/bin
+theia@theia-dvianaon:/home/project$ ls -l /usr/local/bin/backup.sh
+-rwxr--r-- 1 root root 1418 Oct 20 12:09 /usr/local/bin/backup.sh
