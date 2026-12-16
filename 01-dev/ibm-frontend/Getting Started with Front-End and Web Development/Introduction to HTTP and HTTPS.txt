@@ -1,0 +1,70 @@
+Welcome to Introduction to HTTP and HTTPS. After watching this video, you will be able
+to: Define HTTP and identify its request and response
+parts. Describe HTTPS and explore its benefits and
+misconceptions. Identify the differences between HTTP and
+HTTPS, and Explore SSL/TLS protocols and certificates. HTTP, short for Hypertext Transfer Protocol,
+is the language that web servers and browsers use to communicate. When you enter a URL in your browser and hit
+Enter, your browser sends an HTTP request to the server. The server then responds with the requested
+information or an error message. HTTP enables you to retrieve web pages, images,
+videos, and more. It's the foundation for data exchange on the
+web. An HTTP request consists of three main parts: Request line includes the method, URI (Uniform
+Resource Identifier), and HTTP version. The method tells the server what action you
+want to perform, like GET, POST, PUT, or DELETE. Headers provide additional information about
+the request. Headers can contain things like cookies, content
+type, or the user agent. Body is where optional data can be sent along
+with certain types of requests, like POST or PUT. For example, when you submit a form on a website,
+the form inputs are included in the body of the request. Now, let's move on to the HTTP response. It also consists of three main parts. The Status line includes the status code,
+which indicates whether the request was successful or encountered an error. Response headers are similar to the request
+headers. They provide additional information about
+the response. They can include things like the content type
+or cache control. Body contains the actual content being sent
+back to the client. This could be HTML pages, images, JSON data
+(a popular format for exchanging data between a server and a client), and so on. HTTP defines several methods that specify
+how a client interacts with a server. Here are a few commonly used ones.
+The GET method is used to retrieve resources
+from the server. It's generally safe and should not modify
+any data on the server. The POST method is used to submit data to
+the server for processing or storage. It's commonly used when you fill out a form
+on a website, make online purchases, or send data that will modify server-side resources. The PUT method is used to update an existing
+resource on the server with new content provided by the client. The DELETE method is used to remove a resource
+from the server. For instance, the DELETE method would come
+into play if you want to delete your user account from a website. Let’s now talk about HTTPS. HTTPS is an extension of HTTP that adds encryption
+and security measures to the communication between clients and servers. This added layer of security ensures that
+sensitive information, such as login credentials or credit card details, remains private during
+transmission. Here are some benefits of using HTTPS.
+Data Confidentiality: HTTPS encrypts your data, like sealing it in an impenetrable envelope. Only the intended recipient can unlock and
+read it, preventing unauthorized eavesdropping. Authentication: HTTPS verifies the authenticity
+of websites using SSL/TLS certificates. These certificates act as digital passports,
+assuring users they are connecting to legitimate servers. Trustworthiness: When you see the padlock
+icon or "https://" in your browser's address bar, it means the website is using HTTPS. Now, let's highlight the key differences between
+HTTP and HTTPS. Encryption and data security: HTTP doesn't
+encrypt data during transmission, while HTTPS uses SSL/TLS protocols for strong encryption. HTTPS ensures your data is like a secret code
+that only the intended recipient can understand. Identification and authentication: HTTP lacks
+a mechanism for verifying server identity, while HTTPS utilizes SSL/TLS certificates
+to verify server identities. This prevents connecting to malicious imposters
+and ensures you interact with legitimate servers. Impact on website performance: HTTPS adds
+some computational overhead compared to HTTP, potentially impacting performance. However, advancements in hardware and SSL/TLS
+implementations have minimized this impact significantly. SSL/TLS protocols and certificates are vital
+for securing connections and verifying website authenticity. SSL (Secure Sockets Layer) and TLS (Transport
+Layer Security) are cryptographic protocols that ensure secure communication over the
+internet. They establish a secure connection when you
+use HTTPS and encrypt data exchanged between your browser and the server. Digital certificates are proof of website
+authenticity. They contain owner information and are issued
+by trusted Certificate Authorities (CAs). Certificates act as official identification
+cards for websites. When you visit an HTTPS-enabled website, the
+server presents its certificate. Your browser verifies the certificate against
+trusted authorities to ensure validity. This prevents malicious actors from impersonating
+legitimate websites. Now, let's talk about the types of certificates
+you might come across. Self-signed certificates are generated by
+individuals or organizations without involving a third-party Certificate Authority. CA-signed certificates are issued by trusted
+Certificate Authorities. The CA verifies domain
+ownership and organizational details before issuing the certificate. CA-signed certificates offer greater assurance as they can be verified
+against globally recognized root certificates stored in your browser. In this video, you learned that:
+HTTP is the language for web communication, allowing data exchange. HTTP requests have a request line, headers,
+and an optional body. Responses have a status line, headers, and
+a body. Common HTTP methods include GET, POST, PUT,
+and DELETE for different actions. HTTPS adds encryption and security to HTTP,
+safeguarding sensitive data. SSL/TLS protocols and certificates establish secure connections and
+verify website authenticity, and
+Types of certificates include self-signed (no third-party verification) and CA-signed
+(verified by trusted authorities).
